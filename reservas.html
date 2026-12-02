@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservas y Visitas | Nexos Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">Nexos<span>Hub</span></a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="espacios.html">Espacios y Tarifas</a></li>
+          <li><a href="agenda.html">Agenda Tech</a></li>
+          <li><a href="reservas.html" class="active">Reservas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Solicita tu visita o reserva</h1>
+        <p>Completa el formulario y nuestro equipo te confirmará disponibilidad en menos de 2 horas laborables.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="form-container">
+          <form action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana García" required minlength="3" maxlength="80">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Correo electrónico profesional *</label>
+                <input type="email" id="email" name="email" placeholder="ana@empresa.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telefono">Teléfono de contacto *</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+34 600 123 456" pattern="[\+]?[0-9\s\-]{9,18}" title="Introduce un teléfono válido de al menos 9 dígitos" required>
+              </div>
+
+              <div class="form-group">
+                <label for="empresa">Empresa o proyecto (opcional)</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu startup o marca">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tipo-solicitud">Tipo de solicitud *</label>
+                <select id="tipo-solicitud" name="tipo-solicitud" required>
+                  <option value="" disabled selected>Selecciona una opción...</option>
+                  <option value="visita">Visita guiada gratuita + Day Pass</option>
+                  <option value="puesto-fijo">Reserva de Puesto Fijo (240 €/mes)</option>
+                  <option value="despacho">Reserva de Despacho Privado</option>
+                  <option value="sala">Alquiler de Sala de Reuniones por horas</option>
+                  <option value="evento">Inscripción a taller de Agenda Tech</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="personas">Número de personas *</label>
+                <input type="number" id="personas" name="personas" min="1" max="50" value="1" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fecha">Fecha deseada *</label>
+                <input type="date" id="fecha" name="fecha" min="2026-12-02" required>
+              </div>
+
+              <div class="form-group">
+                <label for="franja">Franja horaria preferida *</label>
+                <select id="franja" name="franja" required>
+                  <option value="manana">Mañana (09:30 – 13:30)</option>
+                  <option value="tarde">Tarde (15:30 – 19:30)</option>
+                  <option value="completa">Jornada completa</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="comentarios">Necesidades específicas o comentarios</label>
+              <textarea id="comentarios" name="comentarios" rows="4" maxlength="500" placeholder="Indícanos si necesitas monitores externos, catering para reuniones o información sobre talleres..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-group">
+                <input type="checkbox" name="privacidad" required>
+                <span>He leído y acepto la política de privacidad para gestionar mi solicitud. *</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%; font-size: 1.05rem;">Enviar solicitud de reserva</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo">Nexos<span>Hub</span></div>
+          <p style="margin-top: 0.5rem;">Calle de la Innovación, 42 · Distrito Tecnológico</p>
+        </div>
+        <div>
+          <p><strong>Horario de recepción:</strong> Lunes a Viernes, 8:30 – 20:30</p>
+          <p><strong>Contacto:</strong> hola@nexoshub.es · +34 910 000 123</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Nexos Hub S.L. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
